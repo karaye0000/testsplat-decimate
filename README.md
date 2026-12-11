@@ -6,7 +6,7 @@
 2. 在终端执行面板给出的 `ngrok http <端口>`。把 ngrok 输出的 HTTPS 地址填进 **Proxy URL**，然后用手机扫二维码。[8th Wall 手机测试文档](https://8thwall.org/docs/getting-started/testing)
 3. 用 Safari（iPhone）或 Chrome（Android）打开链接并允许相机访问。把 [marker.jpg](./image-targets/marker_original.jpg) 打印出来或在电脑屏幕上完整显示，再用手机对准图片。看到模型后，慢慢移开手机，让 Marker 完全离开画面，检查模型是否仍留在原处。
 
-当前使用 SuperSplat 导出的 `src/assets/splat/point_cloud_30.spz`（约 19.3 MB，保留约 30% 的点）。模型位置、旋转和缩放与原项目一致。
+当前使用 `src/assets/splat/point_cloud_last_15_clean.spz`（约 4 MB、24.4 万点）。模型位置、旋转和缩放与原项目一致。
 
 ## Studio: Image Targets
 
